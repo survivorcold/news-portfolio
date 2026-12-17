@@ -471,12 +471,6 @@ a {
   color: var(--muted);
 }
 
-.meta-sep {
-  width: 1px;
-  height: 11px;
-  background: var(--line);
-}
-
 .video-card__hit {
   position: absolute;
   inset: 0;

@@ -22,7 +22,7 @@
 
     lastTrigger = trigger || null;
     titleEl.textContent = item.title;
-    metaEl.textContent = [item.platform, item.category, item.dateDisplay].filter(Boolean).join(' · ');
+    metaEl.textContent = [item.platform, item.category].filter(Boolean).join(' · ');
     linkEl.href = item.pageUrl;
     errorEl.hidden = true;
     video.poster = item.poster;
